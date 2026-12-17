@@ -1,196 +1,93 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<!doctype html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Baldev Rathod — AI & ML Engineer, Pune</title>
-<meta name="claude:search" content="Cinematic monochrome portfolio of Baldev Rathod, an AI and machine learning engineer in Pune. Shows RAG, time-series forecasting and geospatial ML projects, an archive, resume and contact links. Styled like a film campaign with Swiss typography and brutalist architecture.">
-<meta name="description" content="Baldev Rathod builds real AI and machine learning systems: RAG, forecasting pipelines and geospatial ML.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f3ef">
+<meta name="description" content="Baldev Rathod — AI & ML Engineer in Pune, India. Projects in RAG, forecasting, geospatial machine learning and data analytics.">
+<title>Baldev Rathod — AI & ML Engineer</title>
 <style>
-:root{--bg:#fff;--sf:#F4F4F2;--fg:#111;--mu:#5A5A5A;--bd:#E2E2DE;--ease:cubic-bezier(.22,1,.36,1);--h:clamp(52px,9vw,136px);--pad:clamp(20px,4vw,56px)}
-[data-theme=dark]{--bg:#0A0A0A;--sf:#141414;--fg:#F5F5F3;--mu:#A0A0A0;--bd:#262626}
-*{box-sizing:border-box;margin:0;padding:0}:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
-html{scroll-behavior:smooth;scroll-padding-top:60px}
-body{background:var(--bg);color:var(--fg);font:400 16px/1.6 Inter,system-ui,sans-serif;transition:background .5s var(--ease),color .5s var(--ease);overflow-x:hidden}
-a{color:inherit}
-.d,h1,h2{font-family:Anton,"Barlow Condensed",Impact,sans-serif;text-transform:uppercase;font-weight:400;line-height:.92;letter-spacing:-.01em}
-.m{font:400 12px/1.5 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.04em;color:var(--mu)}
-:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
-.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--fg);color:var(--bg);padding:8px;z-index:99}
-#prog{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--fg);transform:scaleX(0);transform-origin:0 50%;z-index:60}
-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px var(--pad);background:var(--bg);border-bottom:1px solid var(--bd);transition:background .5s var(--ease)}
-nav b{font:400 18px Anton,sans-serif;letter-spacing:.04em}
-nav ul{display:flex;gap:clamp(12px,2.5vw,32px);list-style:none}
-nav a{text-decoration:none;font:400 12px "JetBrains Mono",monospace;letter-spacing:.06em}
-nav a:hover{color:var(--mu)}
-#tt{background:none;border:1px solid var(--bd);color:var(--fg);padding:8px 14px;border-radius:99px;font:400 12px "JetBrains Mono",monospace;cursor:pointer;min-height:40px}
-@media(max-width:640px){nav ul{display:none}}
-.mnav{display:none;gap:16px;padding:10px var(--pad);border-bottom:1px solid var(--bd);overflow-x:auto}
-.mnav a{font:400 12px "JetBrains Mono",monospace;text-decoration:none;padding:6px 0}
-@media(max-width:640px){.mnav{display:flex}}
-section{padding:clamp(72px,12vw,160px) var(--pad);position:relative}
-/* hero */
-.hero{min-height:calc(100svh - 60px);display:grid;align-content:end;padding-top:40px;padding-bottom:clamp(32px,5vw,64px);overflow:hidden;background:var(--sf)}
-.arch{position:absolute;inset:0;width:100%;height:100%;opacity:.9;clip-path:inset(0 0 100% 0);animation:rv 1.6s .2s var(--ease) forwards}
-@keyframes rv{to{clip-path:inset(0)}}
-.hero>*:not(.arch){position:relative}
-.hero .m{margin-bottom:20px;color:var(--fg)}
-h1{font-size:var(--h);max-width:11ch}
-.ln{display:block;overflow:hidden}.ln>span{display:block;transform:translateY(105%);animation:up 1.2s var(--ease) forwards}
-.ln:nth-child(2)>span{animation-delay:.15s}
-@keyframes up{to{transform:none}}
-.rule{height:1px;background:var(--fg);margin:28px 0;transform:scaleX(0);transform-origin:0 50%;animation:ex 1.4s .5s var(--ease) forwards}
-@keyframes ex{to{transform:scaleX(1)}}
-.hero p.s{max-width:46ch;color:var(--fg);font-size:18px;background:var(--bg);padding:14px 16px;border-left:3px solid var(--fg)}
-.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center;justify-content:space-between}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border:1px solid var(--fg);border-radius:99px;text-decoration:none;font:400 12px "JetBrains Mono",monospace;letter-spacing:.08em;background:var(--bg);transition:background .3s var(--ease),color .3s var(--ease),transform .4s var(--ease)}
-.pill.f{background:var(--fg);color:var(--bg)}.pill:hover{background:var(--fg);color:var(--bg)}.pill.f:hover{background:var(--bg);color:var(--fg)}
-.idx{background:var(--bg);padding:10px 14px;border:1px solid var(--bd);display:grid;gap:2px}
-.idx a{text-decoration:none}.idx a:hover{color:var(--fg)}
-/* reveal */
-.rv{opacity:0;transform:translateY(32px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.rv.in{opacity:1;transform:none}
-.clip{clip-path:inset(0 0 100% 0);transition:clip-path 1.4s var(--ease)}.clip.in{clip-path:inset(0)}
-/* chapters */
-.ch{border-top:1px solid var(--bd)}
-.ch .top{display:flex;justify-content:space-between;gap:16px;margin-bottom:24px}
-.num{font:400 clamp(80px,16vw,240px)/.8 Anton,sans-serif;color:transparent;-webkit-text-stroke:1px var(--fg)}
-.ch h2{font-size:var(--h);margin:20px 0 32px}
-.grid{display:grid;grid-template-columns:5fr 7fr;gap:clamp(24px,5vw,72px)}
-@media(max-width:860px){.grid{grid-template-columns:1fr}}
-.ch:nth-of-type(even) .grid{grid-template-columns:7fr 5fr}.ch:nth-of-type(even) .grid>:first-child{order:2}
-@media(max-width:860px){.ch:nth-of-type(even) .grid>:first-child{order:0}}
-.tech{margin:20px 0}.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-.ph{border:1px dashed var(--bd);padding:12px 20px;border-radius:99px;font:400 12px "JetBrains Mono",monospace;color:var(--mu)}
-.fig{background:var(--sf);border:1px solid var(--bd);padding:clamp(12px,2vw,28px);overflow:hidden}
-.fig svg{width:100%;height:auto;display:block}
-svg text{font-family:"JetBrains Mono",monospace;fill:var(--mu);font-size:10px}
-.st{stroke:var(--fg);fill:none;stroke-width:1}.fl{fill:var(--bg);stroke:var(--fg);stroke-width:1}
-.tabs{display:flex;gap:0;border-bottom:1px solid var(--bd);margin-bottom:16px}
-.tabs button{background:none;border:0;border-bottom:2px solid transparent;color:var(--mu);padding:12px 18px;font:400 12px "JetBrains Mono",monospace;cursor:pointer;min-height:44px;letter-spacing:.06em}
-.tabs button[aria-selected=true]{color:var(--fg);border-color:var(--fg)}
-.pane[hidden]{display:none}.pane{animation:fd .6s var(--ease)}@keyframes fd{from{opacity:0;transform:translateY(8px)}}
-.stg{display:grid;gap:0}.stg button{display:grid;grid-template-columns:36px 1fr;text-align:left;background:none;border:0;border-top:1px solid var(--bd);color:var(--fg);padding:12px 4px;cursor:pointer;font:400 13px "JetBrains Mono",monospace;min-height:44px;transition:padding .4s var(--ease),background .3s}
-.stg button:hover,.stg button[aria-pressed=true]{background:var(--sf);padding-left:14px}
-.stg small{display:block;color:var(--mu);font:400 14px Inter,sans-serif;max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
-.stg button[aria-pressed=true] small{max-height:80px;margin-top:4px}
-.ev{display:grid;grid-template-columns:1fr auto;gap:8px 16px;border-top:1px solid var(--bd);padding:14px 0}
-.ev span:last-child{font:400 12px "JetBrains Mono",monospace;border:1px dashed var(--mu);padding:2px 10px}
-input[type=range]{width:100%;accent-color:var(--fg);height:44px}
-.met{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.met span{border:1px solid var(--bd);padding:4px 12px;font:400 12px "JetBrains Mono",monospace}
-/* archive */
-.at a,.at div.r{display:grid;grid-template-columns:48px 2fr 1.4fr 2fr 110px;gap:16px;align-items:center;padding:20px 8px;border-top:1px solid var(--bd);text-decoration:none;transition:background .4s var(--ease),color .4s var(--ease),padding .4s var(--ease)}
-.at>:last-child{border-bottom:1px solid var(--bd)}
-.at a:hover{background:var(--fg);color:var(--bg);padding-left:20px}.at a:hover .m{color:var(--bg)}
-.at b{font:400 clamp(20px,2.6vw,34px) Anton,sans-serif;text-transform:uppercase;font-weight:400}
-@media(max-width:760px){.at a,.at div.r{grid-template-columns:32px 1fr;gap:4px 12px}.at .m:nth-child(n+3){grid-column:2}}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--fg)}
-.cols>div{padding:24px 24px 24px 0;border-right:1px solid var(--bd)}.cols>div+div{padding-left:24px}.cols>div:last-child{border:0}
-@media(max-width:860px){.cols{grid-template-columns:1fr}.cols>div,.cols>div+div{padding:24px 0;border-right:0;border-bottom:1px solid var(--bd)}}
-.cols h3{font:400 28px Anton,sans-serif;text-transform:uppercase;margin-bottom:12px;font-weight:400}
-.cols li{list-style:none;padding:4px 0;border-bottom:1px solid var(--bd)}
-.fin{background:var(--fg);color:var(--bg);min-height:100svh;display:grid;align-content:space-between;gap:48px}
-.fin .m{color:var(--bg);opacity:.7}.fin h2{font-size:var(--h)}
-.fin .em{font:400 clamp(22px,4.6vw,64px) Anton,sans-serif;letter-spacing:.01em;word-break:break-all;text-decoration:none;border-bottom:1px solid currentColor}
-.fin .pill{border-color:var(--bg);background:transparent;color:var(--bg)}.fin .pill:hover{background:var(--bg);color:var(--fg)}
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;border-top:1px solid color-mix(in srgb,var(--bg) 30%,transparent);padding-top:16px}
-#cur{position:fixed;width:10px;height:10px;border:1px solid var(--fg);border-radius:50%;pointer-events:none;z-index:70;transform:translate(-50%,-50%);transition:width .3s var(--ease),height .3s var(--ease);mix-blend-mode:normal;display:none}
-@media(hover:hover) and (pointer:fine){#cur{display:block}}
-.js #intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;animation:gone 0s 6s forwards}@keyframes gone{to{visibility:hidden}}
-#intro{display:none}
-#intro i{position:absolute;left:0;right:0;height:50.2%;background:#0A0A0A;transition:transform 1.3s var(--ease)}#intro .pt{top:0}#intro .pb{bottom:0}
-#intro.out .pt{transform:translateY(-101%)}#intro.out .pb{transform:translateY(101%)}
-#intro .in{position:relative;color:#F5F5F3;text-align:center;padding:0 var(--pad);transition:opacity .5s}#intro.out .in{opacity:0}
-.mk{overflow:hidden}.mk span{display:block;font:400 clamp(44px,10vw,150px)/1 Anton,sans-serif;letter-spacing:.02em;transform:translateY(110%);animation:up 1.2s .2s var(--ease) forwards}
-.ir{height:1px;background:#F5F5F3;margin:20px auto;width:min(60vw,520px);transform:scaleX(0);animation:ex 1.4s .1s var(--ease) forwards}
-#intro .is{color:#A0A0A0;opacity:0;animation:fi 1s 1.1s forwards}@keyframes fi{to{opacity:1}}
-#skip{position:absolute;z-index:2;right:var(--pad);bottom:calc(24px + env(safe-area-inset-bottom,0px));background:none;border:1px solid #555;color:#A0A0A0;padding:0 20px;min-height:44px;border-radius:99px;font:400 12px "JetBrains Mono",monospace;letter-spacing:.08em;cursor:pointer}#skip:hover{color:#F5F5F3;border-color:#F5F5F3}
-.js body:not(.go){overflow:hidden}
-.js body:not(.go) .arch,.js body:not(.go) .ln>span,.js body:not(.go) .rule{animation-play-state:paused}
-@media(prefers-reduced-motion:reduce){#intro{display:none!important}body{overflow:auto!important}*,*::before,*::after{animation:none!important;transition:none!important}.arch,.rule{clip-path:none;transform:none}.ln>span{transform:none}.rv,.clip{opacity:1;transform:none;clip-path:none}html{scroll-behavior:auto}#cur{display:none!important}}
-
-/* ---- refinement pass ---- */
-h1,h2,.d,nav b,.num,.at b,.cols h3,.fin .em,.mk span,.ch h2{font-family:Archivo,Anton,Impact,sans-serif;font-variation-settings:"wdth" 62;font-weight:800;letter-spacing:-.03em;line-height:.88}
-.fin .em{letter-spacing:-.02em;line-height:1}.cols h3,.at b{letter-spacing:-.015em;line-height:1}
-body{font-size:17px;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
-.m{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
-::selection{background:var(--fg);color:var(--bg)}
-nav b{font-size:20px;letter-spacing:.01em}
-nav a{position:relative;font-size:11px;letter-spacing:.12em;padding:6px 0}
-nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--fg);transform:scaleX(0);transform-origin:0 50%;transition:transform .5s var(--ease)}nav a:hover::after{transform:scaleX(1)}
-h1{font-size:clamp(64px,13.5vw,224px);max-width:none;line-height:.82;letter-spacing:-.035em}
-.hero>.gl,.hero>.hm{position:absolute}
-.gl{inset:0 var(--pad);display:grid;grid-template-columns:repeat(3,1fr);pointer-events:none}.gl i{border-left:1px solid var(--fg);opacity:.16}.gl i:last-child{border-right:1px solid var(--fg)}
-.hm{top:22px;left:var(--pad);right:var(--pad);display:flex;justify-content:space-between;color:var(--fg)}
-.hero .m{background:var(--bg);display:inline-block;padding:6px 10px}
-.ch h2{font-size:clamp(56px,11vw,176px);margin:12px 0 40px}
-.num{-webkit-text-stroke:1.5px var(--fg);font-size:clamp(90px,17vw,260px);line-height:.78}
-.ch .d{font-size:clamp(34px,4.6vw,66px)!important;line-height:.95!important}
-.fig{position:relative;border-color:var(--fg)}
-.fig::before,.fig::after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--fg);pointer-events:none}
-.fig::before{top:-1px;left:-1px;border-right:0;border-bottom:0}.fig::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
-.pill{position:relative;overflow:hidden;isolation:isolate;letter-spacing:.14em;font-size:11px;min-height:52px;padding:0 32px}
-.pill::before{content:"";position:absolute;inset:0;background:var(--fg);transform:translateY(101%);transition:transform .6s var(--ease);z-index:-1}
-.pill:hover{background:var(--bg);color:var(--bg)}.pill:hover::before{transform:none}
-.pill.f{background:var(--fg);color:var(--bg)}.pill.f::before{background:var(--bg)}.pill.f:hover{background:var(--fg);color:var(--fg)}
-.fin .pill::before{background:var(--bg)}.fin .pill:hover{background:transparent;color:var(--fg)}
-.mq{overflow:hidden;border-top:1px solid var(--fg);border-bottom:1px solid var(--fg);padding:18px 0;background:var(--bg)}
-.mt{display:flex;width:max-content;animation:mq 38s linear infinite}
-.mt span{font:800 clamp(34px,6vw,84px)/1 Archivo,Anton,sans-serif;font-variation-settings:"wdth" 62;text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap;padding-right:.5em;color:transparent;-webkit-text-stroke:1px var(--fg)}
-.mt span:nth-child(even){color:var(--fg);-webkit-text-stroke:0}
-@keyframes mq{to{transform:translateX(-50%)}}
-.at a:hover b{letter-spacing:0}.at b{transition:letter-spacing .5s var(--ease)}
-.cols h3{border-bottom:1px solid var(--fg);padding-bottom:10px}
-.fin h2{font-size:clamp(56px,12vw,200px);line-height:.84}
-.fin .em{font-size:clamp(22px,5vw,76px)}
-@media(prefers-reduced-motion:reduce){.mt{animation:none}}
+:root{--bg:#f4f3ef;--paper:#fff;--fg:#111;--muted:#666;--line:rgba(17,17,17,.17);--accent:#c7ff4a;--max:1440px;--pad:clamp(20px,5vw,76px);--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--fg);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}::selection{background:var(--accent);color:#111}
+.wrap{width:min(100%,var(--max));margin:auto;padding-inline:var(--pad)}
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:900;letter-spacing:-.07em;font-size:clamp(18px,2vw,25px)}.navlinks{display:flex;gap:clamp(14px,2.6vw,38px);align-items:center}.navlinks a,.eyebrow,.mono,.theme{font:700 11px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em}.navlinks a{position:relative}.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:1px;background:currentColor;transition:right .25s}.navlinks a:hover:after{right:0}.theme{border:1px solid var(--line);background:transparent;border-radius:99px;padding:12px 17px;cursor:pointer}.menu{display:none}
+.hero{position:relative;min-height:min(780px,calc(100svh - 82px));display:flex;flex-direction:column;justify-content:center;padding-block:clamp(76px,11vw,150px) 64px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0 var(--pad);pointer-events:none;background:linear-gradient(90deg,transparent calc(33.333% - .5px),var(--line) 33.333%,transparent calc(33.333% + .5px),transparent calc(66.666% - .5px),var(--line) 66.666%,transparent calc(66.666% + .5px));opacity:.55}
+.hero-top,.hero-bottom,.hero h1,.hero-copy{position:relative;z-index:1}.hero-top{display:flex;justify-content:space-between;gap:16px;margin-bottom:clamp(32px,6vw,78px)}.hero h1{font-size:clamp(64px,13vw,190px);line-height:.82;letter-spacing:-.095em;text-transform:uppercase;margin:0;max-width:1200px;font-weight:950}.hero h1 span{display:block}.hero-copy{margin:clamp(32px,5vw,58px) 0 0 auto;max-width:560px;font-size:clamp(19px,2.2vw,29px);line-height:1.35;letter-spacing:-.04em}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-top:clamp(42px,7vw,90px)}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 25px;border:1px solid var(--fg);border-radius:99px;font:700 11px ui-monospace,monospace;letter-spacing:.13em;transition:background .2s,color .2s,transform .2s}.btn:hover{transform:translateY(-3px);background:var(--fg);color:var(--bg)}.btn.primary{background:var(--fg);color:var(--bg)}.btn.primary:hover{background:var(--accent);color:#111;border-color:#111}.hero-index{display:flex;gap:18px;flex-wrap:wrap;font:700 10px ui-monospace,monospace;letter-spacing:.1em}
+.ticker{overflow:hidden;border-block:1px solid var(--line);padding:17px 0;white-space:nowrap}.ticker-track{display:flex;width:max-content;gap:28px;animation:marquee 34s linear infinite;font-weight:900;font-size:clamp(23px,4vw,48px);letter-spacing:-.06em;text-transform:uppercase}.ticker-track span:nth-child(odd){-webkit-text-stroke:1px var(--fg);color:transparent}@keyframes marquee{to{transform:translateX(-50%)}}
+section.section{padding-block:clamp(76px,10vw,140px);border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:start;margin-bottom:clamp(35px,6vw,76px)}.section-head h2{font-size:clamp(44px,8vw,112px);line-height:.86;letter-spacing:-.085em;margin:0;text-transform:uppercase}.eyebrow{color:var(--muted);text-transform:uppercase}
+.project{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(230px,.65fr);gap:clamp(20px,4vw,55px);padding:32px 0;border-top:1px solid var(--line)}.project:last-child{border-bottom:1px solid var(--line)}.project-no{font:700 13px ui-monospace,monospace;color:var(--muted)}.project h3{font-size:clamp(35px,6vw,76px);letter-spacing:-.075em;line-height:.9;margin:0 0 18px;text-transform:uppercase}.project .tag{font:700 10px ui-monospace,monospace;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}.project p{font-size:16px;line-height:1.65;color:var(--muted);max-width:620px;margin:0 0 17px}.project-side{display:flex;flex-direction:column;justify-content:space-between;gap:25px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chips span{font:700 10px ui-monospace,monospace;letter-spacing:.04em;border:1px solid var(--line);border-radius:99px;padding:8px 10px}.pending{font:700 10px ui-monospace,monospace;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.archive{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.archive-item{padding:22px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:38px 1fr;gap:15px}.archive-item:nth-last-child(-n+1){border-bottom:1px solid var(--line)}.archive-item b{display:block;font-size:20px;letter-spacing:-.04em}.archive-item small{display:block;color:var(--muted);margin-top:7px;font:11px ui-monospace,monospace}
+.about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(35px,8vw,110px)}.about-intro{font-size:clamp(25px,4vw,48px);line-height:1.12;letter-spacing:-.06em;margin:0;max-width:760px}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.detail h3{font:700 11px ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:12px}.detail p,.detail li{font-size:14px;line-height:1.8;color:var(--muted)}.detail ul{list-style:none;margin:12px 0;padding:0}
+.resume-band{background:#111;color:#f4f3ef;padding:clamp(35px,7vw,90px);display:flex;justify-content:space-between;align-items:center;gap:30px}.resume-band h2{font-size:clamp(38px,7vw,90px);letter-spacing:-.08em;line-height:.9;margin:0;text-transform:uppercase}.resume-band p{color:#aaa;max-width:360px;line-height:1.6}.resume-band .btn{border-color:#f4f3ef;white-space:nowrap}.resume-band .btn:hover{background:var(--accent);color:#111;border-color:var(--accent)}
+.contact{padding-block:clamp(80px,12vw,160px)}.contact h2{font-size:clamp(48px,10vw,140px);letter-spacing:-.09em;line-height:.85;text-transform:uppercase;margin:15px 0 40px;max-width:1000px}.contact-row{display:flex;justify-content:space-between;gap:25px;align-items:end;flex-wrap:wrap}.email{font-size:clamp(20px,3vw,34px);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px}.socials{display:flex;gap:20px;font:700 11px ui-monospace,monospace;letter-spacing:.1em}
+footer{border-top:1px solid var(--line);padding-block:23px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font:10px ui-monospace,monospace;letter-spacing:.1em}
+body.dark{--bg:#111;--paper:#1a1a1a;--fg:#f4f3ef;--muted:#aaa;--line:rgba(244,243,239,.2);--accent:#c7ff4a}
+@media(max-width:800px){.nav{min-height:70px}.navlinks{gap:13px}.navlinks a{font-size:9px}.hero{min-height:auto;padding-block:85px 55px}.hero h1{font-size:clamp(58px,13.5vw,110px)}.hero-bottom{align-items:start;flex-direction:column}.hero-index{gap:12px}.project{grid-template-columns:42px 1fr}.project-side{grid-column:2}.about-grid{grid-template-columns:1fr}.resume-band{align-items:start;flex-direction:column}.archive{grid-template-columns:1fr}}
+@media(max-width:560px){.nav{flex-wrap:wrap;padding-block:14px}.brand{font-size:19px}.navlinks{order:3;width:100%;overflow-x:auto;padding:5px 0 3px;justify-content:space-between}.navlinks a{font-size:9px;white-space:nowrap}.theme{padding:10px 13px}.hero-top{margin-bottom:40px}.hero-top .eyebrow:last-child{display:none}.hero h1{font-size:clamp(53px,13.3vw,76px);letter-spacing:-.085em;line-height:.9}.hero-copy{font-size:20px;margin-top:32px}.hero-index{display:none}.actions{width:100%}.actions .btn{flex:1;padding-inline:12px;font-size:10px}.project{gap:12px 15px;padding:27px 0}.project h3{font-size:clamp(34px,10vw,52px)}.project p{font-size:14px}.detail-grid{grid-template-columns:1fr}.contact-row{align-items:start;flex-direction:column}.contact h2{font-size:clamp(48px,12vw,70px)}footer{font-size:9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
-<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div id="intro"><i class="pt"></i><i class="pb"></i><div class="in" aria-hidden="true"><div class="mk"><span>BALDEV RATHOD</span></div><div class="ir"></div><div class="m is">AI &amp; ML ENGINEERING — PUNE, INDIA</div></div><button id="skip" type="button" aria-label="Skip intro">SKIP INTRO</button></div>
-<a class="skip" href="#work">Skip to content</a>
-<div id="prog" aria-hidden="true"></div><div id="cur" aria-hidden="true"></div>
-<nav aria-label="Primary">
-<b>BALDEV RATHOD</b>
-<ul><li><a href="#work">WORK</a></li><li><a href="#archive">ARCHIVE</a></li><li><a href="#about">ABOUT</a></li><li><a href="#resume">RESUME</a></li><li><a href="#contact">CONTACT</a></li></ul>
-<button id="tt" aria-label="Toggle light and dark theme" aria-pressed="false">DARK</button>
-</nav>
-<div class="mnav"><a href="#work">WORK</a><a href="#archive">ARCHIVE</a><a href="#about">ABOUT</a><a href="#resume">RESUME</a><a href="#contact">CONTACT</a></div>
-<main>
-<header class="hero" id="top">
-<div class="gl" aria-hidden="true"><i></i><i></i><i></i></div><div class="hm m" aria-hidden="true"><span>REEL 01 — 2026</span><span>MONOCHROME / 35MM</span></div>
-<svg class="arch" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" data-par="0.04">
-<g fill="none"><rect x="640" y="-20" width="260" height="840" fill="#8a8a86"/><polygon points="900,-20 1220,120 1220,820 900,820" fill="#3a3a38"/><polygon points="640,-20 520,60 520,820 640,820" fill="#c9c9c4"/>
-<rect x="260" y="260" width="300" height="560" fill="#6d6d69"/><polygon points="260,260 560,260 700,360 400,360" fill="#d8d8d3"/><polygon points="400,360 700,360 700,820 400,820" fill="#1d1d1c"/>
-<rect x="-20" y="560" width="480" height="260" fill="#232322"/><polygon points="-20,560 460,560 300,620 -20,620" fill="#9a9a96"/>
-<g stroke="#111" stroke-opacity=".5"><path d="M900 120V820M1060 190V820M640 160H900M420 360V820"/></g></g></svg>
-<p class="m">PUNE, INDIA / AI &amp; ML ENGINEERING</p>
-<h1 aria-label="Intelligence that ships."><span class="ln"><span>INTELLIGENCE</span></span><span class="ln"><span>THAT SHIPS.</span></span></h1>
-<div class="rule"></div>
-<p class="s">I build intelligent software — from grounded retrieval systems to forecasting pipelines and applied machine learning.</p>
-<div class="row"><div class="btns"><a class="pill f mag" href="#work">EXPLORE WORK</a><a class="pill mag" data-l="github" rel="noopener" target="_blank">GITHUB</a></div>
-<nav class="idx m" aria-label="Project index"><a href="#p1">01 KHOJ AI</a><a href="#p2">02 SALESIQ</a><a href="#p3">03 SMART ROAD SAFETY</a></nav></div>
-</header>
-
-<div class="mq" aria-hidden="true"><div class="mt"><span>RAG / Document Intelligence /</span><span>Time-Series Forecasting /</span><span>Geospatial ML /</span><span>LLM Systems /</span><span>Applied Machine Learning /</span><span>RAG / Document Intelligence /</span><span>Time-Series Forecasting /</span><span>Geospatial ML /</span><span>LLM Systems /</span><span>Applied Machine Learning /</span></div></div>
-<section id="work" aria-labelledby="wk"><p class="m" id="wk">SELECTED WORK / 03 CHAPTERS</p></section>
-
-<article class="ch" id="p1"><section>
-<div class="top rv"><span class="num" aria-hidden="true">01</span><span class="m">RAG / DOCUMENT INTELLIGENCE</span></div>
-<h2 class="rv">KHOJ AI</h2>
-<div class="grid"><div class="rv">
-<p class="d" style="font-size:clamp(32px,4.4vw,60px);line-height:1">ANSWERS.<br>GROUNDED IN<br>EVIDENCE.</p>
-<p style="margin-top:20px;max-width:46ch">A document intelligence system designed to retrieve relevant information, ground LLM responses in source material and reduce unsupported answers.</p>
-<p class="m tech">PYTHON / RAG / FAISS / EMBEDDINGS / LLMS / NLP</p>
-<div class="links" data-proj="khoj"></div></div>
-<div class="fig clip" data-par="0.03">
-<div class="tabs" role="tablist"><button role="tab" aria-selected="true" aria-controls="t1" id="b1">PIPELINE</button><button role="tab" aria-selected="false" aria-controls="t2" id="b2" tabindex="-1">EVALUATION</button></div>
-<div class="pane" id="t1" role="tabpanel" aria-labelledby="b1">
-<svg viewBox="0 0 400 130" aria-hidden="true"><g class="st"><path d="M30 28h40v50H30z" class="fl"/><path d="M38 20h40v50H38z" class="fl" transform="translate(4 -4)"/><path d="M46 12h40v50H46z" class="fl" transform="translate(8 -8)"/></g><g class="st" id="pl"><path d="M110 60H150M200 60H240M290 60H330" stroke-dasharray="4 4" style="animation:dash 2s linear infinite"/></g><text x="22" y="108">DOCS</text><text x="146" y="108">EMBED</text><text x="236" y="108">FAISS</text><text x="330" y="108">ANSWER</text><rect x="150" y="38" width="46" height="44" class="fl"/><rect x="240" y="38" width="46" height="44" class="fl"/><rect x="330" y="38" width="46" height="44" class="fl"/></svg>
-<style>@keyframes dash{to{stroke-dashoffset:-16}}</style>
-<div class=
+<header class="topbar"><div class="wrap nav">
+<a class="brand" href="#top">BALDEV RATHOD</a>
+<div class="navlinks" aria-label="Main navigation"><a href="#work">WORK</a><a href="#archive">ARCHIVE</a><a href="#about">ABOUT</a><a href="#resume">RESUME</a><a href="#contact">CONTACT</a></div>
+<button class="theme" id="themeToggle" type="button" aria-label="Toggle dark mode">DARK</button>
+</div></header>
+<main id="top">
+<div class="wrap">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-top"><span class="eyebrow">PUNE, INDIA / AI &amp; ML ENGINEERING</span><span class="eyebrow">PORTFOLIO / 2026</span></div>
+<h1 id="hero-title"><span>INTELLIGENCE</span><span>THAT SHIPS.</span></h1>
+<p class="hero-copy">I build intelligent software — from grounded retrieval systems to forecasting pipelines and applied machine learning.</p>
+<div class="hero-bottom"><div class="actions"><a class="btn primary" href="#work">EXPLORE WORK ↘</a><a class="btn" href="https://github.com/baldev09" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div><div class="hero-index"><a href="#p1">01 KHOJ AI</a><a href="#p2">02 SALESIQ</a><a href="#p3">03 SMART ROAD SAFETY</a></div></div>
+</section></div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>RAG / DOCUMENT INTELLIGENCE /</span><span>TIME-SERIES FORECASTING /</span><span>GEOSPATIAL ML /</span><span>LLM SYSTEMS /</span><span>APPLIED MACHINE LEARNING /</span><span>RAG / DOCUMENT INTELLIGENCE /</span><span>TIME-SERIES FORECASTING /</span><span>GEOSPATIAL ML /</span><span>LLM SYSTEMS /</span><span>APPLIED MACHINE LEARNING /</span></div></div>
+<div class="wrap">
+<section class="section" id="work">
+<div class="section-head"><div><p class="eyebrow">SELECTED WORK / 03 CHAPTERS</p><h2>Selected<br>work.</h2></div><span class="eyebrow">01 — 03</span></div>
+<article class="project" id="p1"><div class="project-no">01</div><div><p class="tag">RAG / DOCUMENT INTELLIGENCE</p><h3>KHOJ AI</h3><p>A document intelligence system designed to retrieve relevant information, ground LLM responses in source material and reduce unsupported answers.</p><p>Pipeline focus: document ingestion, embeddings, vector search and evidence-grounded responses.</p></div><div class="project-side"><div class="chips"><span>PYTHON</span><span>RAG</span><span>FAISS</span><span>EMBEDDINGS</span><span>LLMs</span><span>NLP</span></div><span class="pending">Source &amp; live demo links coming soon</span></div></article>
+<article class="project" id="p2"><div class="project-no">02</div><div><p class="tag">TIME SERIES / DATA INTELLIGENCE</p><h3>SALESIQ</h3><p>A retail intelligence system exploring revenue trends, forecasting, anomalies and uncertainty through statistical models.</p><p>Historical analysis, forecasting, anomaly detection, uncertainty and model comparison using MAE, RMSE, MAPE and R².</p></div><div class="project-side"><div class="chips"><span>PYTHON</span><span>PANDAS</span><span>NUMPY</span><span>SQL</span><span>SARIMA</span><span>HOLT-WINTERS</span><span>MONTE CARLO</span><span>POWER BI</span></div><span class="pending">Forecast horizon: 6 months · Illustrative data, not measured model output. Metrics pending evaluation.</span></div></article>
+<article class="project" id="p3"><div class="project-no">03</div><div><p class="tag">GEOSPATIAL MACHINE LEARNING</p><h3>SMART ROAD SAFETY</h3><p>A geospatial road safety system combining location intelligence, route analysis and machine learning to explore road risk and emergency assistance.</p><p>Route risk scoring, geospatial visualization, fuel estimation, road-condition analysis and emergency workflows.</p></div><div class="project-side"><div class="chips"><span>PYTHON</span><span>STREAMLIT</span><span>FOLIUM</span><span>GEOPY</span><span>RANDOM FOREST</span><span>LOGISTIC REGRESSION</span></div><span class="pending">Source &amp; live demo links coming soon</span></div></article>
+</section>
+<section class="section" id="archive">
+<div class="section-head"><div><p class="eyebrow">ADDITIONAL PROJECTS</p><h2>Project<br>archive.</h2></div></div>
+<div class="archive">
+<div class="archive-item"><span class="project-no">01</span><div><b>Telecom Customer Churn Prediction</b><small>CLASSIFICATION / PYTHON / SCIKIT-LEARN</small></div></div>
+<div class="archive-item"><span class="project-no">02</span><div><b>E-Commerce RFM Segmentation</b><small>CUSTOMER ANALYTICS / PYTHON / PANDAS</small></div></div>
+<div class="archive-item"><span class="project-no">03</span><div><b>Loan Default Risk Assessment</b><small>RISK MODELLING / PYTHON / SCIKIT-LEARN</small></div></div>
+<div class="archive-item"><span class="project-no">04</span><div><b>Retail Sales Intelligence — SQL</b><small>BUSINESS ANALYTICS / SQL</small></div></div>
+<div class="archive-item"><span class="project-no">05</span><div><b>Netflix Data Analysis — Power BI</b><small>DATA VISUALIZATION / POWER BI</small></div></div>
+</div>
+</section>
+<section class="section" id="about">
+<div class="section-head"><div><p class="eyebrow">ABOUT / CAPABILITIES</p><h2>Built on<br>curiosity.</h2></div></div>
+<div class="about-grid"><p class="about-intro">AI &amp; ML engineering graduate from Pune, building retrieval systems, forecasting pipelines and applied machine learning projects.</p>
+<div class="detail-grid">
+<div class="detail"><h3>Core stack</h3><ul><li>Python · SQL</li><li>Pandas · NumPy</li><li>Scikit-learn · Machine Learning</li><li>LLMs · RAG · Time Series</li><li>Excel · Power BI</li></ul></div>
+<div class="detail"><h3>Education</h3><p><strong>B.E. Computer Science Engineering — AI &amp; ML</strong><br>University of Mumbai<br>2022–2026</p></div>
+<div class="detail"><h3>Languages</h3><p>English<br>Hindi<br>Marathi</p></div>
+<div class="detail"><h3>Certifications</h3><p>Data Scientist<br>Generative AI<br>Data Storytelling</p></div>
+</div></div>
+</section>
+<section class="section" id="resume">
+<div class="resume-band"><div><p class="eyebrow">RESUME / PROFILE</p><h2>Let's talk<br>about the work.</h2><p>B.E. Computer Science Engineering — AI &amp; ML, University of Mumbai. Full work history and project details can be shared on request.</p></div><a class="btn" href="mailto:okbaldev123@gmail.com?subject=Resume%20Request">REQUEST RESUME ↗</a></div>
+</section>
+<section class="contact" id="contact"><p class="eyebrow">CONTACT / OPEN TO OPPORTUNITIES</p><h2>LET'S BUILD.<br>SOMETHING INTELLIGENT.</h2><div class="contact-row"><a class="email" href="mailto:okbaldev123@gmail.com">okbaldev123@gmail.com</a><div class="socials"><a href="https://www.linkedin.com/in/baldev09" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="https://github.com/baldev09" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div></div></section>
+<footer><span>PUNE, INDIA / AVAILABLE FOR OPPORTUNITIES</span><span>© 2026 BALDEV RATHOD</span><a href="#top">BACK TO TOP ↑</a></footer>
+</div>
+</main>
+<script>
+(function(){
+ const button=document.getElementById('themeToggle');
+ button.addEventListener('click',function(){
+   const dark=document.body.classList.toggle('dark');
+   button.textContent=dark?'LIGHT':'DARK';
+   button.setAttribute('aria-pressed',String(dark));
+   document.querySelector('meta[name="theme-color"]').setAttribute('content',dark?'#111111':'#f4f3ef');
+ });
+})();
+</script>
+</body>
+</html>
